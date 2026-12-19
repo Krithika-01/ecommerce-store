@@ -27,6 +27,9 @@ A responsive E-Commerce Storefront built using **React.js** and the **Fake Store
 - Vite
 - Fake Store API
 - Git and GitHub
+<img width="1920" height="1080" alt="Screenshot (1477)" src="https://github.com/user-attachments/assets/cb61c7a3-f47d-4297-a949-f9c69d0d1e29" />
+<img width="1920" height="1080" alt="Screenshot (1478)" src="https://github.com/user-attachments/assets/50fe5b93-9ab7-40c1-8c1f-50aa20dd7ee3" />
+
 
 ## 🌐 API Integration
 
